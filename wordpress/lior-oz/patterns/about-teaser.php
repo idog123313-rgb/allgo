@@ -13,16 +13,12 @@
 <h2 class="wp-block-heading has-olive-color has-text-color has-xx-large-font-size">אודות</h2>
 <!-- /wp:heading -->
 
-<!-- wp:separator {"backgroundColor":"bark"} -->
-<hr class="wp-block-separator has-text-color has-bark-color has-alpha-channel-opacity has-bark-background-color has-background"/>
-<!-- /wp:separator -->
-
 <!-- wp:paragraph {"textColor":"muted"} -->
-<p class="has-muted-color has-text-color">לי-אור עוז היא סופרת ותסריטאית עם תואר בפסיכולוגיה ולימודי תעודה בבימוי קולנוע.</p>
+<p class="has-muted-color has-text-color">ליאור עוז היא סופרת ותסריטאית עם תואר בפסיכולוגיה ולימודי תעודה בבימוי קולנוע.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted"} -->
-<p class="has-muted-color has-text-color">היא כתבה את ״הנסיך״ ואת ״ג׳פטו״, ביימה סרט קצר, וכותבת על הנפש שמאחורי הדמויות שאנחנו פוגשים בספרים ועל המסך.</p>
+<p class="has-muted-color has-text-color">היא כתבה את ״הנסיך״, ״השדים של ג׳פטו״ ו״כלואה״, ביימה סרט קצר, וכותבת על הנפש שמאחורי הדמויות שאנחנו פוגשים בספרים ועל המסך.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"is-style-text-link","textColor":"olive"} -->
@@ -32,7 +28,7 @@
 
 <!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"is-style-arch"} -->
-<figure class="wp-block-image size-full is-style-arch"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder-portrait.jpg' ) ); ?>" alt="פורטרט של לי-אור עוז"/></figure>
+<figure class="wp-block-image size-full is-style-arch"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder-portrait.jpg' ) ); ?>" alt="פורטרט של ליאור עוז"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

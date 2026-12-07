@@ -1,0 +1,36 @@
+<style>
+.pv-bar{position:fixed;inset-inline:0;bottom:0;z-index:99;display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;padding:.6rem max(1rem,env(safe-area-inset-left)) calc(.6rem + env(safe-area-inset-bottom));background:#22150D;color:#EEE3D4;font:15px/1.3 Assistant,system-ui,sans-serif;box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+.pv-bar span{opacity:.85}
+.pv-bar button{font:inherit;font-weight:600;min-height:44px;padding:.5rem 1.1rem;border:1px solid #D9BC9E;background:#D9BC9E;color:#22150D;cursor:pointer}
+.pv-bar button[aria-pressed=true]{background:#5C6849;border-color:#5C6849;color:#F8F3EB}
+.pv-bar button:focus-visible{outline:2px solid #F8F3EB;outline-offset:2px}
+body{padding-bottom:76px}
+body.pv-pick *:hover{outline:2px dashed #5C6849;outline-offset:2px;cursor:copy}
+body.pv-pick .pv-bar *:hover{outline:0;cursor:pointer}
+.wp-block-navigation__responsive-container.is-menu-open{display:flex!important}
+</style>
+<div class="pv-bar" data-uncommentable><span id="pv-msg">תצוגה מקדימה לבדיקה. משהו לתקן?</span><button id="pv-btn" type="button" aria-pressed="false" hidden>הוספת הערה</button></div>
+<script>
+{
+  // Mobile menu (replaces WordPress's own script, which is not part of this preview)
+  const box=document.querySelector('.wp-block-navigation__responsive-container');
+  const open=document.querySelector('.wp-block-navigation__responsive-container-open');
+  const close=document.querySelector('.wp-block-navigation__responsive-container-close');
+  const set=on=>{if(!box)return;box.classList.toggle('is-menu-open',on);box.classList.toggle('has-modal-open',on);document.documentElement.classList.toggle('has-modal-open',on);if(on)close&&close.focus();else open&&open.focus()};
+  open&&open.addEventListener('click',()=>set(true));
+  close&&close.addEventListener('click',()=>set(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+
+  // Comments: tap the button, then tap the part of the page the note is about
+  const btn=document.getElementById('pv-btn'),msg=document.getElementById('pv-msg');
+  let comments=null,pick=false;
+  const setPick=on=>{pick=on;btn.setAttribute('aria-pressed',on);document.body.classList.toggle('pv-pick',on);btn.textContent=on?'ביטול':'הוספת הערה';msg.textContent=on?'עכשיו לחצו על החלק באתר שעליו ההערה':'תצוגה מקדימה לבדיקה. משהו לתקן?'};
+  btn.addEventListener('click',()=>setPick(!pick));
+  document.addEventListener('click',async e=>{
+    if(!pick||e.target.closest('.pv-bar'))return;
+    e.preventDefault();e.stopPropagation();setPick(false);
+    try{await comments.openComposer({element:e.target})}catch(err){msg.textContent='לא הצלחתי לפתוח הערה כאן. אפשר להשתמש בכפתור ההערות של Claude למעלה.'}
+  },true);
+  if(window.claude&&claude.use)claude.use('comments').then(c=>{if(c){comments=c;btn.hidden=false}}).catch(()=>{});
+}
+</script>

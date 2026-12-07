@@ -1,7 +1,7 @@
 /*
 Theme Name: Li-Or Oz
 Description: ערכת נושא בעברית לאתר סופרת: ספרים, בלוג, קולנוע ואודות. מבוססת על כיוון עיצוב ד׳.
-Version: 0.1.0
+Version: 0.2.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 7.4
@@ -42,3 +42,72 @@ Text Domain: lior-oz
 
 :where(a,button):focus-visible{outline:2px solid var(--wp--preset--color--olive);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* ---------- v0.2 redesign ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+
+/* Hero: two full-height panels, text on paper, cover on linen */
+.hero-split{min-height:min(88vh,860px);gap:0!important}
+.hero-split h1{margin:0 0 var(--wp--preset--spacing--40)}
+.hero-copy{max-width:34rem;margin-inline-start:auto}
+.hero-split .is-style-book-cover img{box-shadow:0 2px 3px rgba(34,21,13,.18),0 40px 70px -28px rgba(34,21,13,.6)}
+
+/* The opening line of the book: the one loud element on the page */
+.wp-block-quote.is-style-opening-line{position:relative;border:0;margin:0 0 var(--wp--preset--spacing--40);padding:0;padding-inline-start:3.2rem}
+.wp-block-quote.is-style-opening-line::before{content:"״";position:absolute;inset-inline-start:-.2rem;top:-1.9rem;font-family:var(--wp--preset--font-family--serif);font-size:7rem;line-height:1;color:var(--wp--preset--color--sand)}
+.wp-block-quote.is-style-opening-line p{font-family:var(--wp--preset--font-family--serif);font-size:var(--wp--preset--font-size--large);line-height:1.4;color:var(--wp--preset--color--bark)}
+
+/* Book shelf */
+.shelf .wp-block-image{margin:0}
+.shelf .wp-block-image a{display:block;transition:transform .35s ease}
+.shelf .wp-block-image a:hover{transform:translateY(-6px)}
+.shelf h3{font-size:var(--wp--preset--font-size--large);margin-bottom:.25rem}
+.shelf h3 a{text-decoration:none;color:inherit}
+.shelf p{margin-top:.25rem}
+
+/* Blog as a table of contents with dotted leaders */
+.is-style-toc{border-top:1px solid var(--wp--preset--color--ink)}
+.is-style-toc > li{margin:0!important;border-bottom:1px solid #e3d5c4}
+.toc-row{gap:1rem!important;padding-block:1.35rem}
+.toc-row .wp-block-post-title{margin:0;font-size:var(--wp--preset--font-size--large);font-weight:500;flex:0 1 auto}
+.toc-row .wp-block-post-title a{text-decoration:none}
+.toc-row .wp-block-post-title a:hover{color:var(--wp--preset--color--olive)}
+.toc-leader{flex:1 1 2rem;min-width:2rem;border-bottom:2px dotted var(--wp--preset--color--sand);margin-bottom:.55rem!important}
+.toc-row .wp-block-post-terms{white-space:nowrap;font-family:var(--wp--preset--font-family--sans);font-size:var(--wp--preset--font-size--small);color:var(--wp--preset--color--muted)}
+.toc-row .wp-block-post-terms a{text-decoration:none;color:inherit}
+.blog-title{max-width:16ch}
+.blog-lede{margin-top:var(--wp--preset--spacing--30)}
+
+/* Footer */
+.site-footer .wp-block-navigation{font-family:var(--wp--preset--font-family--sans)}
+.site-footer .wp-block-site-title a{text-decoration:none}
+.footer-legal{border-top:1px solid rgba(238,227,212,.2);padding-top:var(--wp--preset--spacing--40);color:#B9A897}
+
+@media (max-width:781px){
+  .hero-split{min-height:0}
+  .hero-split > .wp-block-column:last-child{order:-1;padding-block:var(--wp--preset--spacing--60)!important}
+  .hero-split > .wp-block-column{padding-inline:1.375rem!important}
+  .hero-split > .wp-block-column:first-child{padding-block:var(--wp--preset--spacing--60)!important}
+  .hero-copy{margin-inline:0}
+  .hero-split .wp-block-buttons{flex-direction:column;align-items:stretch}
+  .hero-split .wp-block-button{width:100%}
+  .hero-split .wp-block-button__link{width:100%}
+  .wp-block-quote.is-style-opening-line{padding-inline-start:2.4rem}
+  .wp-block-quote.is-style-opening-line::before{font-size:5rem;top:-1.3rem}
+  .shelf{display:grid!important;grid-template-columns:repeat(3,minmax(9.5rem,1fr));overflow-x:auto;scroll-snap-type:x mandatory;gap:1.25rem!important;padding-bottom:.5rem}
+  .shelf > .wp-block-column{scroll-snap-align:start}
+  .shelf .is-style-book-cover img{width:100%!important}
+  .toc-leader{display:none}
+  .toc-row{flex-wrap:wrap!important;gap:.25rem!important}
+  .toc-row .wp-block-post-terms{flex-basis:100%}
+}
+.shelf .wp-block-image img{width:100%!important;height:auto;aspect-ratio:2/3;object-fit:cover;display:block}
+.shelf > .wp-block-column{max-width:300px}
+.shelf{justify-content:space-between}
+@media (max-width:781px){
+  .hero-split .is-style-book-cover img{width:200px!important;box-shadow:0 24px 40px -22px rgba(34,21,13,.55)}
+}
+.wp-site-blocks > main,.wp-site-blocks > footer,.wp-site-blocks > .site-footer{margin-block-start:0}
+:where(.wp-site-blocks) > *{margin-block-start:0}

@@ -1,17 +1,30 @@
-<!-- wp:group {"tagName":"footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
-<footer class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"1.6rem"}}} -->
+<!-- wp:group {"tagName":"footer","className":"site-footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|50","margin":{"top":"0"}},"elements":{"link":{"color":{"text":"var:preset|color|paper"}}}},"backgroundColor":"ink","textColor":"linen","layout":{"type":"constrained"}} -->
+<footer class="wp-block-group site-footer has-linen-color has-ink-background-color has-text-color has-background has-link-color" style="margin-top:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"width":"50%"} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:site-title {"level":0,"style":{"elements":{"link":{"color":{"text":"var:preset|color|paper"}}}},"textColor":"paper","fontSize":"x-large"} /-->
+
+<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
+<p style="margin-top:var(--wp--preset--spacing--30)">סופרת ותסריטאית. כותבת על הדמויות שאנחנו לא אמורים לאהוב.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"25%"} -->
+<div class="wp-block-column" style="flex-basis:25%"><!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"0.6rem"}}} -->
 <!-- wp:navigation-link {"label":"צרו קשר","url":"/contact/","kind":"custom"} /-->
 <!-- wp:navigation-link {"label":"תמכו ביצירה שלי","url":"/support/","kind":"custom"} /-->
 <!-- wp:navigation-link {"label":"הכותב הצעיר","url":"/young-writer/","kind":"custom"} /-->
-<!-- /wp:navigation -->
+<!-- /wp:navigation --></div>
+<!-- /wp:column -->
 
-<!-- wp:social-links {"iconColor":"bark","iconColorValue":"#3B2418","className":"is-style-logos-only","layout":{"type":"flex","justifyContent":"center"}} -->
-<ul class="wp-block-social-links has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"https://www.instagram.com/","service":"instagram"} /-->
+<!-- wp:column {"width":"25%"} -->
+<div class="wp-block-column" style="flex-basis:25%"><!-- wp:navigation {"overlayMenu":"never","layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"0.6rem"}}} -->
+<!-- wp:navigation-link {"label":"אינסטגרם","url":"https://www.instagram.com/","kind":"custom","opensInNewTab":true} /-->
+<!-- wp:navigation-link {"label":"פייסבוק","url":"https://www.facebook.com/","kind":"custom","opensInNewTab":true} /-->
+<!-- /wp:navigation --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
 
-<!-- wp:social-link {"url":"https://www.facebook.com/","service":"facebook"} /--></ul>
-<!-- /wp:social-links -->
-
-<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.875rem"}},"textColor":"muted","fontFamily":"sans"} -->
-<p class="has-text-align-center has-muted-color has-text-color has-sans-font-family" style="font-size:0.875rem">© לי-אור עוז</p>
+<!-- wp:paragraph {"align":"wide","className":"footer-legal","fontSize":"small","fontFamily":"sans"} -->
+<p class="alignwide footer-legal has-sans-font-family has-small-font-size">© ליאור עוז. כל הזכויות שמורות.</p>
 <!-- /wp:paragraph --></footer>
 <!-- /wp:group -->
