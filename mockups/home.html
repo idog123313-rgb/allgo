@@ -33,9 +33,36 @@ h2{font-family:"Liberation Serif",serif;font-size:32px;color:var(--plum);margin-
 .alt{background:#f1e6dc}
 footer{background:var(--ink);color:#e9dfe9;padding:40px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 footer a{color:#e9dfe9;margin-inline-end:18px;text-decoration:none}
-@media(max-width:720px){.hero{grid-template-columns:1fr;padding:36px 6%}h1{font-size:34px}.photo{max-width:320px;margin:auto}nav{gap:14px;font-size:15px}}
+.burger{display:none}
+@media(max-width:720px){
+header{padding:14px 20px;position:sticky;top:0;z-index:5;flex-wrap:nowrap}
+.logo{font-size:22px}
+.burger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.burger span{width:24px;height:2px;background:var(--plum);border-radius:2px}
+nav{display:none;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid #eadfd3;box-shadow:0 10px 20px #0001}
+nav a{padding:14px 24px;border-top:1px solid #f3ebe3;font-size:17px}
+#menu:checked~nav{display:flex}
+.hero{grid-template-columns:1fr;gap:26px;padding:28px 22px 44px;text-align:center}
+.hero .photo{order:-1;width:72%;max-width:280px;margin:auto;border-radius:200px 200px 14px 14px}
+h1{font-size:34px}
+.tag{font-size:15px;margin-bottom:10px}
+p{font-size:17px}
+.chips{justify-content:center;gap:8px;margin:14px 0 22px}
+.chips span{font-size:14px;padding:3px 12px}
+.btn{display:block;margin:0 0 10px;padding:13px}
+section{padding:44px 0}
+h2{font-size:27px;margin-bottom:20px}
+.books{display:flex;overflow-x:auto;gap:16px;padding:6px 22px 14px;scroll-snap-type:x mandatory}
+.book{flex:0 0 42%;scroll-snap-align:start}
+.cover{font-size:20px}
+.cards{padding:0 22px;gap:12px}
+.card{padding:18px 20px}
+.card b{font-size:18px}
+footer{flex-direction:column;align-items:center;text-align:center;padding:32px 22px;gap:14px}
+}
 </style></head><body>
 <header><div class="logo">לי-אור עוז</div>
+<input type="checkbox" id="menu" hidden><label for="menu" class="burger" aria-label="תפריט"><span></span><span></span><span></span></label>
 <nav><a>בית</a><a>ספרים</a><a>הבלוג</a><a>הנסיך</a><a>קולנוע</a><a>הכותב הצעיר</a><a>צרו קשר</a></nav></header>
 
 <div class="hero">
