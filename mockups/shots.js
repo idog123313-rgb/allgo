@@ -1,6 +1,6 @@
 const {chromium,devices}=require('playwright');
 (async()=>{const b=await chromium.launch();
-for(const o of ['a','b','c']){
+for(const o of (process.argv[2]||'abc').split('')){
  const url='file://'+__dirname+`/option-${o}.html`;
  let p=await b.newPage({viewport:{width:1280,height:860},deviceScaleFactor:1.5});
  await p.goto(url); await p.evaluate(()=>document.fonts.ready);
