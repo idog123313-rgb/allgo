@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הדמיה – דף הבית</title>
+<style>
+:root{--ink:#2b2230;--plum:#5b3a5e;--rose:#b5566b;--cream:#faf5ef;--gold:#b98b3e}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Liberation Sans","DejaVu Sans",sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+header{background:#fff;border-bottom:1px solid #eadfd3;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-family:"Liberation Serif",serif;font-size:26px;color:var(--plum);font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:16px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--rose)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:70px 6%}
+.photo{aspect-ratio:4/5;border-radius:200px 200px 16px 16px;background:linear-gradient(160deg,#d9b8c0,#8c6a8f);display:flex;align-items:flex-end;justify-content:center;color:#fff;padding:24px;font-size:15px;text-align:center}
+h1{font-family:"Liberation Serif",serif;font-size:46px;color:var(--plum);line-height:1.2;margin-bottom:12px}
+.tag{color:var(--rose);letter-spacing:.5px;margin-bottom:18px}
+p{font-size:18px;margin-bottom:16px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 26px}
+.chips span{background:#fff;border:1px solid #e3d3c6;border-radius:99px;padding:4px 14px;font-size:15px}
+.btn{display:inline-block;background:var(--plum);color:#fff;padding:12px 28px;border-radius:99px;text-decoration:none;margin-inline-end:10px}
+.btn.o{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+section{padding:60px 6%}
+h2{font-family:"Liberation Serif",serif;font-size:32px;color:var(--plum);margin-bottom:28px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.card{background:#fff;border-radius:14px;padding:26px;border:1px solid #eadfd3}
+.card b{display:block;color:var(--plum);font-size:20px;margin-bottom:6px}
+.card small{font-size:15px;color:#5d5262}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;max-width:760px;margin:auto}
+.book{text-align:center}
+.cover{aspect-ratio:2/3;border-radius:6px 12px 12px 6px;box-shadow:0 8px 20px #0003;display:flex;align-items:center;justify-content:center;color:#fff;font-family:serif;font-size:26px;padding:12px;margin-bottom:12px}
+.book span{font-size:14px;color:#5d5262;display:block}
+.alt{background:#f1e6dc}
+footer{background:var(--ink);color:#e9dfe9;padding:40px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer a{color:#e9dfe9;margin-inline-end:18px;text-decoration:none}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:36px 6%}h1{font-size:34px}.photo{max-width:320px;margin:auto}nav{gap:14px;font-size:15px}}
+</style></head><body>
+<header><div class="logo">לי-אור עוז</div>
+<nav><a>בית</a><a>ספרים</a><a>הבלוג</a><a>הנסיך</a><a>קולנוע</a><a>הכותב הצעיר</a><a>צרו קשר</a></nav></header>
+
+<div class="hero">
+<div><div class="tag">סופרת · תסריטאית · פסיכולוגית</div>
+<h1>שלום, אני לי-אור</h1>
+<p>אני כותבת ספרים וסיפורים, ובוחנת דרך הפסיכולוגיה והקולנוע למה אנחנו נמשכים לדמויות שאנחנו לא אמורים לאהוב. טוב שהגעתם.</p>
+<div class="chips"><span>פסיכולוגיה</span><span>תעודה בבימוי סרט</span><span>כתיבת תסריטים</span></div>
+<a class="btn">לספרים שלי</a><a class="btn o">לבלוג</a></div>
+<div class="photo">כאן תבוא התמונה היפה לדף השער</div></div>
+
+<section class="alt"><h2>ספרים</h2>
+<div class="books">
+<div class="book"><div class="cover" style="background:#5b3a5e">הנסיך</div><b>הנסיך</b><span>עברית · דיגיטלי</span><span>קינדל · אמזון</span></div>
+<div class="book"><div class="cover" style="background:#b5566b">ג׳פטו</div><b>ג׳פטו</b><span>עברית · דיגיטלי</span><span>קינדל · אמזון</span></div>
+<div class="book"><div class="cover" style="background:#8a7a9c">בקרוב</div><b>גרסה באנגלית</b><span>English edition</span><span>בהכנה</span></div></div></section>
+
+<section><h2>מה תמצאו באתר</h2>
+<div class="cards">
+<div class="card"><b>למה אנחנו נמשכים לדמויות רעות?</b><small>הבלוג: מאמרים, דעות וניתוח דמויות מהקולנוע והתרבות.</small></div>
+<div class="card"><b>הנסיך</b><small>איך נוצרה הדמות והדרך שלה אל המסך.</small></div>
+<div class="card"><b>קולנוע</b><small>הסרט הקצר, תסריטים וביקורות.</small></div>
+<div class="card"><b>הכותב הצעיר</b><small>טיפים לכתיבה (עדיין בבדיקה).</small></div></div></section>
+
+<footer><div><a>צרו קשר</a><a>תמכו ביצירה שלי</a></div><div><a>אינסטגרם</a><a>פייסבוק</a></div></footer>
+</body></html>
