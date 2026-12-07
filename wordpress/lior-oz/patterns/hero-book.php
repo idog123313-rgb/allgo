@@ -9,8 +9,8 @@
 <!-- wp:columns {"align":"full","className":"hero-split","style":{"spacing":{"blockGap":{"left":"0"},"margin":{"top":"0","bottom":"0"}}}} -->
 <div class="wp-block-columns alignfull hero-split" style="margin-top:0;margin-bottom:0"><!-- wp:column {"verticalAlignment":"center","width":"54%","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-column is-vertically-aligned-center" style="padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--60);flex-basis:54%"><!-- wp:group {"className":"hero-copy","layout":{"type":"default"}} -->
-<div class="wp-block-group hero-copy"><!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading">הנסיך</h1>
+<div class="wp-block-group hero-copy"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">הנסיך</h2>
 <!-- /wp:heading -->
 
 <!-- wp:quote {"className":"is-style-opening-line"} -->

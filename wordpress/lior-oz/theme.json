@@ -11,42 +11,42 @@
 				{
 					"slug": "paper",
 					"name": "נייר",
-					"color": "#F8F3EB"
+					"color": "#FBF3EA"
 				},
 				{
 					"slug": "linen",
 					"name": "פשתן",
-					"color": "#EEE3D4"
+					"color": "#F8E8D9"
 				},
 				{
 					"slug": "sand",
 					"name": "חול",
-					"color": "#D9BC9E"
+					"color": "#D8BDA2"
 				},
 				{
 					"slug": "sage",
 					"name": "מרווה",
-					"color": "#A9B39C"
+					"color": "#A9B19C"
 				},
 				{
 					"slug": "olive",
 					"name": "זית",
-					"color": "#5C6849"
+					"color": "#677055"
 				},
 				{
 					"slug": "muted",
 					"name": "חום רך",
-					"color": "#5E4A3D"
+					"color": "#65503F"
 				},
 				{
 					"slug": "bark",
 					"name": "חום כהה",
-					"color": "#3B2418"
+					"color": "#3C2619"
 				},
 				{
 					"slug": "ink",
 					"name": "דיו",
-					"color": "#22150D"
+					"color": "#3C2619"
 				}
 			]
 		},
@@ -362,7 +362,7 @@
 			},
 			"button": {
 				"color": {
-					"background": "var:preset|color|ink",
+					"background": "var:preset|color|olive",
 					"text": "var:preset|color|paper"
 				},
 				"typography": {
@@ -383,7 +383,7 @@
 				},
 				":hover": {
 					"color": {
-						"background": "var:preset|color|olive"
+						"background": "var:preset|color|bark"
 					}
 				},
 				":focus": {
