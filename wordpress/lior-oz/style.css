@@ -1,0 +1,44 @@
+/*
+Theme Name: Li-Or Oz
+Description: ערכת נושא בעברית לאתר סופרת: ספרים, בלוג, קולנוע ואודות. מבוססת על כיוון עיצוב ד׳.
+Version: 0.1.0
+Requires at least: 6.6
+Tested up to: 6.9
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: lior-oz
+*/
+
+/* Book cover image: soft shadow, like a real book on a table */
+.is-style-book-cover img{box-shadow:0 30px 60px -30px rgba(59,36,24,.55)}
+
+@media (max-width:781px){.is-style-book-cover img{width:240px!important}}
+
+/* Keep a short link on one line */
+.nowrap-links a{white-space:nowrap}
+
+/* Arched image: round top, straight bottom */
+.wp-block-image.is-style-arch img{border-radius:999px 999px 0 0}
+
+/* Colored band that ends in one shallow curve */
+.wp-block-group.is-style-curve-bottom{clip-path:ellipse(120% 100% at 50% 0%);padding-bottom:clamp(5rem,9vw,9rem)!important}
+@media (max-width:781px){.wp-block-group.is-style-curve-bottom{clip-path:ellipse(170% 100% at 50% 0%)}}
+
+/* Simple list of posts with a hairline between them */
+.is-style-rule-list > li{padding-block:1.4rem;border-bottom:1px solid #eadccd;margin:0!important}
+.is-style-rule-list > li:first-child{padding-top:0}
+
+/* Text links used as secondary actions */
+.is-style-text-link a{font-family:var(--wp--preset--font-family--sans);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+/* Header stays readable on phones */
+.site-header{border-bottom:1px solid #eadccd}
+@media (max-width:781px){.site-header{position:sticky;top:0;z-index:20;background:var(--wp--preset--color--paper)}}
+.wp-block-navigation__responsive-container.is-menu-open{background:var(--wp--preset--color--paper)!important;padding:1.25rem 1.375rem!important}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content{align-items:stretch!important;padding-top:3rem}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container{align-items:stretch!important;gap:0!important;width:100%}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item{font-size:1.15rem;border-bottom:1px solid #eadccd;padding-block:.75rem}
+
+:where(a,button):focus-visible{outline:2px solid var(--wp--preset--color--olive);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}

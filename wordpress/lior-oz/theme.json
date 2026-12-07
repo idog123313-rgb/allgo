@@ -1,0 +1,519 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{
+					"slug": "paper",
+					"name": "נייר",
+					"color": "#FCF8F2"
+				},
+				{
+					"slug": "linen",
+					"name": "פשתן",
+					"color": "#F4EADF"
+				},
+				{
+					"slug": "sand",
+					"name": "חול",
+					"color": "#DCBFA2"
+				},
+				{
+					"slug": "sage",
+					"name": "מרווה",
+					"color": "#A9B39C"
+				},
+				{
+					"slug": "olive",
+					"name": "זית",
+					"color": "#667157"
+				},
+				{
+					"slug": "muted",
+					"name": "חום רך",
+					"color": "#6B5547"
+				},
+				{
+					"slug": "bark",
+					"name": "חום כהה",
+					"color": "#3B2418"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "serif",
+					"name": "Frank Ruhl Libre",
+					"fontFamily": "'Frank Ruhl Libre', serif",
+					"fontFace": [
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "300",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-hebrew-300-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-hebrew-400-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-hebrew-500-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-hebrew-700-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "300",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-latin-300-normal.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Frank Ruhl Libre",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/frank-ruhl-libre-latin-400-normal.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				},
+				{
+					"slug": "sans",
+					"name": "Assistant",
+					"fontFamily": "Assistant, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Assistant",
+							"fontStyle": "normal",
+							"fontWeight": "300",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/assistant-hebrew-300-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Assistant",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/assistant-hebrew-400-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Assistant",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/assistant-hebrew-600-normal.woff2"
+							],
+							"unicodeRange": "U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+						},
+						{
+							"fontFamily": "Assistant",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/assistant-latin-400-normal.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Assistant",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/assistant-latin-600-normal.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "קטן",
+					"size": "0.875rem",
+					"fluid": false
+				},
+				{
+					"slug": "medium",
+					"name": "רגיל",
+					"size": "1.1875rem",
+					"fluid": {
+						"min": "1.125rem",
+						"max": "1.1875rem"
+					}
+				},
+				{
+					"slug": "large",
+					"name": "גדול",
+					"size": "1.75rem",
+					"fluid": {
+						"min": "1.375rem",
+						"max": "1.75rem"
+					}
+				},
+				{
+					"slug": "x-large",
+					"name": "גדול מאוד",
+					"size": "2.875rem",
+					"fluid": {
+						"min": "2.125rem",
+						"max": "2.875rem"
+					}
+				},
+				{
+					"slug": "xx-large",
+					"name": "ענק",
+					"size": "3.75rem",
+					"fluid": {
+						"min": "2.625rem",
+						"max": "3.75rem"
+					}
+				},
+				{
+					"slug": "display",
+					"name": "תצוגה",
+					"size": "5.125rem",
+					"fluid": {
+						"min": "3.25rem",
+						"max": "5.125rem"
+					}
+				}
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"vw"
+			],
+			"spacingSizes": [
+				{
+					"slug": "20",
+					"name": "1",
+					"size": "0.5rem"
+				},
+				{
+					"slug": "30",
+					"name": "2",
+					"size": "1rem"
+				},
+				{
+					"slug": "40",
+					"name": "3",
+					"size": "1.5rem"
+				},
+				{
+					"slug": "50",
+					"name": "4",
+					"size": "clamp(1.75rem, 3vw, 2.5rem)"
+				},
+				{
+					"slug": "60",
+					"name": "5",
+					"size": "clamp(2.25rem, 5vw, 4.5rem)"
+				},
+				{
+					"slug": "70",
+					"name": "6",
+					"size": "clamp(3.5rem, 8vw, 7rem)"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1140px"
+		},
+		"border": {
+			"radiusSizes": [
+				{
+					"slug": "none",
+					"name": "ללא",
+					"size": "0"
+				},
+				{
+					"slug": "small",
+					"name": "קטן",
+					"size": "2px"
+				},
+				{
+					"slug": "arch",
+					"name": "קשת",
+					"size": "999px 999px 0 0"
+				}
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|paper",
+			"text": "var:preset|color|bark"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|serif",
+			"fontSize": "var:preset|font-size|medium",
+			"lineHeight": "1.8",
+			"fontWeight": "400"
+		},
+		"spacing": {
+			"padding": {
+				"left": "clamp(1.375rem, 4vw, 2.5rem)",
+				"right": "clamp(1.375rem, 4vw, 2.5rem)",
+				"top": "0",
+				"bottom": "0"
+			},
+			"blockGap": "1.25rem"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "300",
+					"lineHeight": "1.15"
+				},
+				"color": {
+					"text": "var:preset|color|bark"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var:preset|font-size|display",
+					"lineHeight": "1"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var:preset|font-size|xx-large"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var:preset|font-size|large",
+					"fontWeight": "400",
+					"lineHeight": "1.35"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "currentColor"
+				},
+				"typography": {
+					"textDecoration": "underline"
+				},
+				":hover": {
+					"color": {
+						"text": "var:preset|color|olive"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|olive",
+					"text": "var:preset|color|paper"
+				},
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontWeight": "600",
+					"fontSize": "1.03rem"
+				},
+				"border": {
+					"radius": "2px"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.95rem",
+						"bottom": "0.95rem",
+						"left": "2.1rem",
+						"right": "2.1rem"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "#56604a"
+					}
+				},
+				":focus": {
+					"outline": {
+						"color": "var:preset|color|bark",
+						"offset": "3px",
+						"style": "solid",
+						"width": "2px"
+					}
+				}
+			},
+			"caption": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontSize": "var:preset|font-size|small"
+				},
+				"color": {
+					"text": "var:preset|color|muted"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontSize": "1.8rem",
+					"fontWeight": "400"
+				},
+				"color": {
+					"text": "var:preset|color|olive"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontSize": "1rem"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/post-date": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontSize": "var:preset|font-size|small"
+				},
+				"color": {
+					"text": "var:preset|color|muted"
+				}
+			},
+			"core/post-terms": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "600"
+				},
+				"color": {
+					"text": "var:preset|color|olive"
+				},
+				"elements": {
+					"link": {
+						"typography": {
+							"textDecoration": "none"
+						}
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"background": "var:preset|color|sand",
+					"text": "var:preset|color|sand"
+				},
+				"border": {
+					"width": "0 0 1px 0"
+				}
+			},
+			"core/quote": {
+				"border": {
+					"left": {
+						"width": "0"
+					},
+					"right": {
+						"width": "0"
+					},
+					"top": {
+						"width": "0"
+					},
+					"bottom": {
+						"width": "0"
+					}
+				},
+				"typography": {
+					"fontSize": "var:preset|font-size|large",
+					"fontWeight": "300"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "כותרת עליונה",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "כותרת תחתונה",
+			"area": "footer"
+		}
+	],
+	"customTemplates": [
+		{
+			"name": "page-wide",
+			"title": "עמוד רחב (ללא כותרת)",
+			"postTypes": [
+				"page"
+			]
+		}
+	]
+}

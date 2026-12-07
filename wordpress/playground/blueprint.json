@@ -1,0 +1,12 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "steps": [
+    { "step": "login", "username": "admin" },
+    { "step": "activateTheme", "themeFolderName": "lior-oz" },
+    { "step": "setSiteOptions", "options": { "blogname": "לי-אור עוז", "blogdescription": "סופרת ותסריטאית", "permalink_structure": "/%postname%/" } },
+    { "step": "setSiteLanguage", "language": "he_IL" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php';\n$cat1 = wp_insert_term('ניתוח דמות','category'); $cat2 = wp_insert_term('פסיכולוגיה וקולנוע','category'); $cat3 = wp_insert_term('כתיבה','category');\n$posts = [ ['ג׳וקר: כשהסרט מבקש מאיתנו להזדהות','מה קורה כשהסיפור נותן לנבל את כל הסיבות שבעולם, ומה זה עושה לצופה.',$cat1], ['הנבל הרומנטי ומה הוא מלמד אותנו על אהבה','על הקו הדק בין דמות מורכבת לבין האדרה של פגיעה.',$cat2], ['איך כותבים דמות אפלה שאי אפשר לשנוא','מה למדתי מהעבודה על הנסיך.',$cat3] ];\nforeach ($posts as $i => $p) { wp_insert_post(['post_title'=>$p[0],'post_excerpt'=>$p[1],'post_content'=>'<!-- wp:paragraph --><p>'.$p[1].' זהו פוסט לדוגמה, כדי לראות איך הבלוג נראה.</p><!-- /wp:paragraph -->','post_status'=>'publish','post_date'=>date('Y-m-d H:i:s', time()-($i+1)*86400),'post_category'=>[is_array($p[2])?$p[2]['term_id']:1]]); }\nwp_delete_post(1, true);\n$blog = wp_insert_post(['post_title'=>'הבלוג','post_name'=>'blog','post_type'=>'page','post_status'=>'publish']);\n$home = wp_insert_post(['post_title'=>'בית','post_name'=>'home','post_type'=>'page','post_status'=>'publish']);\nupdate_option('show_on_front','page'); update_option('page_on_front',$home); update_option('page_for_posts',$blog);\nforeach (['about'=>'אודות','books'=>'ספרים','the-prince'=>'הנסיך','film'=>'קולנוע','young-writer'=>'הכותב הצעיר','contact'=>'צרו קשר','support'=>'תמכו ביצירה שלי'] as $slug=>$t) { wp_insert_post(['post_title'=>$t,'post_name'=>$slug,'post_type'=>'page','post_status'=>'publish','post_content'=>'<!-- wp:paragraph --><p>תוכן העמוד יבוא כאן.</p><!-- /wp:paragraph -->']); }\nflush_rewrite_rules();" }
+  ]
+}
